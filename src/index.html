@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./output.css">
+    <title>Coba Tailwind</title>
+</head>
+<body>
+    <h2 class="text-3xl font-bold underline text-center">Halo Tailwind</h2>
+    <p class="mt-5 text-3xl text-center text-blue-500">
+        Ini adalah contoh penggunaan Tailwind CSS.
+    </p>
+    <div class="container mx-auto px-4">
+        <nav class="bg-gray-800 p-4 mt-5 rounded">
+            <ul class="flex space-x-4 justify-center">
+                <li class="font-bold text-white">
+                    <p>Warung Tante</p>
+                </li>
+                <li><a href="#" class="text-white hover:text-gray-400" id="tentang">Tentang</a></li>
+                <li><a href="#" class="text-white hover:text-gray-400" id="kontak">Kontak</a></li>
+            </ul>
+        </nav>
+        <div class="flex justify-center mt-10">
+            <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded" id="tombolSaya">
+                Klik Saya
+            </button>
+        </div>
+        <div class="card w-96 bg-white shadow-md rounded-lg overflow-hidden mx-auto mt-10">
+            <img class="w-full h-48 object-cover" src="img/Shelby GT 1080p.jpg" alt="Gambar Contoh">
+            <div class="p-4">
+                <h3 class="text-xl font-semibold mb-2">Gambar Warung</h3>
+                <p class="text-gray-700 text-base text-justify">
+                    Ini adalah warung tante puji yang biasanya digunakan oleh anak sekolah untuk membeli jajanan. 
+                    Warung ini menyediakan berbagai macam jajanan yang lezat dan terjangkau. Sehingga banyak anak sekolah yang sering berkunjung ke warung ini untuk membeli jajanan favorit mereka.
+                </p>
+            </div>
+        </div>
+        <div class="card w-96 bg-white shadow-md rounded-lg overflow-hidden mx-auto mt-10 p-4" itemid="tentang">
+            <p class="text-justify mt-10 mx-20">
+                Warung ini didirikan pada tahun 2020 oleh Tante Puji yang memiliki passion di bidang kuliner. Warung ini menyajikan berbagai macam jajanan anak sekolah. 
+                Dengan suasana yang nyaman dan pelayanan yang ramah, Warung Tante menjadi tempat favorit bagi banyak orang untuk nongkrong, bersantai bersama teman-teman, 
+                melepas lelah setelah beraktivitas, atau sekadar menikmati waktu luang sambil menikmati hidangan lezat yang ditawarkan.
+            </p>
+        </div>
+        <div>
+            <div class="card w-96 bg-white shadow-md rounded-lg overflow-hidden mx-auto mt-10 p-4" itemid="kontak">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="bg-white p-4 rounded shadow">
+                        <h4 class="text-lg font-semibold mb-2">No Telepon</h4>
+                        <p class="text-gray-700">081214081745</p>
+                    </div>
+                    <div class="bg-white p-4 rounded shadow">
+                        <h4 class="text-lg font-semibold mb-2">Alamat</h4>
+                        <p class="text-gray-700 flex-3">Jalan Karasak Utara 2 gang 3 No. 7, Bandung, Jawa Barat, 40243</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <footer class="bg-gray-800 text-white text-center p-4 mt-10">
+            &copy; 2025 Coba Tailwind. All rights reserved.
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById('kontak').addEventListener('click', function(event) {
+            event.preventDefault();
+            document.querySelector('[itemid="kontak"]').scrollIntoView({ behavior: 'smooth' });
+        });
+
+        document.getElementById('tentang').addEventListener('click', function(event) {
+            event.preventDefault();
+            document.querySelector('[itemid="tentang"]').scrollIntoView({ behavior: 'smooth' });
+        });
+
+        document.getElementById('tombolSaya').addEventListener('click', function() {
+            alert('Tombol telah diklik!');
+        });
+    </script>
+</body>
+</html>
